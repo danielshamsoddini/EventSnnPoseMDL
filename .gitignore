@@ -1,0 +1,33 @@
+*.mp4
+*.avi
+*.csv
+*.npy
+*.pkl
+*.npz
+*.pt
+mega_output/*
+mega_output_fixed_cam/*
+mega_output_random_cam/*
+
+0_base_dope/*
+1_crowded_dope/*
+2_round_object_dope/*
+3_moving_objects_dope/*
+experiment_20260219_150418/*
+0_base_dope copy/*
+experiment_20260225_171940/*
+experiment_20260226_124845/*
+experiment_20260302_180115/*
+v2e/*
+experiment_20260307_171701/*
+experiment_train_3_scenarios/*
+*.pth
+experiment_evaluate_dataset/*
+# eval_results/**
+eval_results/**/*.png
+*.zip
+*.tar.gz
+results/**
+eval_results/**
+__pycache__/**
+

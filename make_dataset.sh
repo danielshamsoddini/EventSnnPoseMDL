@@ -1,0 +1,23 @@
+python dataset_prep.py experiment_train_3_scenarios/0_base_dope 0 9000
+python dataset_prep.py experiment_train_3_scenarios/0_base_dope 9000 18000
+python dataset_prep.py experiment_train_3_scenarios/0_base_dope 18000 27000
+python dataset_prep.py experiment_train_3_scenarios/0_base_dope 27000 36000
+python dataset_prep.py experiment_train_3_scenarios/0_base_dope 36000 45000
+python dataset_prep.py experiment_train_3_scenarios/0_base_dope 45000 54000
+python dataset_prep.py experiment_train_3_scenarios/0_base_dope 54000 60000
+
+python dataset_prep.py experiment_train_3_scenarios/1_2_object_dope 0 9000
+python dataset_prep.py experiment_train_3_scenarios/1_2_object_dope 9000 18000
+python dataset_prep.py experiment_train_3_scenarios/1_2_object_dope 18000 27000
+python dataset_prep.py experiment_train_3_scenarios/1_2_object_dope 27000 36000
+python dataset_prep.py experiment_train_3_scenarios/1_2_object_dope 36000 45000
+python dataset_prep.py experiment_train_3_scenarios/1_2_object_dope 45000 54000
+python dataset_prep.py experiment_train_3_scenarios/1_2_object_dope 54000 60000
+
+python dataset_prep.py experiment_train_3_scenarios/2_round_base_dope 0 9000
+python dataset_prep.py experiment_train_3_scenarios/2_round_base_dope 9000 18000
+python dataset_prep.py experiment_train_3_scenarios/2_round_base_dope 18000 27000
+python dataset_prep.py experiment_train_3_scenarios/2_round_base_dope 27000 36000
+python dataset_prep.py experiment_train_3_scenarios/2_round_base_dope 36000 45000
+python dataset_prep.py experiment_train_3_scenarios/2_round_base_dope 45000 54000
+python dataset_prep.py experiment_train_3_scenarios/2_round_base_dope 54000 60000
