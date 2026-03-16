@@ -9,7 +9,7 @@ Please read my handoff document [link](Handoff_Document.md) for a more detailed 
 Here are Google Drive links to my datasets as well:
 https://drive.google.com/drive/folders/1Hy4rkUUsmjR1hyTGil1kphvHdHbnzHTm?usp=sharing
 
-Just download and unzip them in this base directory. There are zip files for my training/validation dataset, test dataset, the evaluate.py results, and the plot_results.py outputs.
+Just download and unzip them in this base directory. There are zip files for my training/validation dataset, test dataset, the models I used and their evaluate.py results, and the plot_results.py outputs.
 
 If they do not work, please let me know (dshamsoddini@u.northwestern.edu) and I can reupload them.
 
